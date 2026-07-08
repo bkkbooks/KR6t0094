@@ -1,0 +1,49 @@
+canonical_identifier: bkk:krp/KR6t0094/v1
+canonical_location: https://kanripo.org/bkk/KR6t0094/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0094_001.yaml, hash: 'sha256:a81fc4c06e356828b6ff92f9990a86e85ad50fd9527c9fa0e00d96888de390f0'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0094_001.markers.yaml, hash: 'sha256:e2eaab01673e996e51e09ba82d3d356094fc9da44b010db6199fe2411e0d15fa'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 15854
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0094_T_001-0362b22.h.1
+    span:
+    - body
+    - 0
+    - 15854
+  label: 教時諍論
+  type: section
+  level: 2
+metadata:
+  identifiers:
+    krp: KR6t0094
+    canon: T
+    vol: 2395B.75
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0094.xml
+  edition:
+    short: bkk
+hash: sha256:9e94c53783344c66eb269ce0048dafecba9475c5bb676359821009cac94b4545
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
